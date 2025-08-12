@@ -45,4 +45,8 @@ class User extends Authenticatable
     public function profile(){
         return $this->hasOne(Profile::class); // equal to $this->hasOne(Profile::class, 'user_id', 'id');
     }
+
+    public function posts(){
+        return $this->hasMany(Post::class); // equal to $this->hasMany(Post::class, 'user_id', 'id');
+    }
 }
