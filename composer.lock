@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "88970a0117c062eed55fa8728fc43833",
+    "content-hash": "eb81487ef294b6f043effd9cb94f368b",
     "packages": [
         {
             "name": "brick/math",
@@ -5560,6 +5560,63 @@
                 "source": "https://github.com/tijsverkoyen/CssToInlineStyles/tree/v2.3.0"
             },
             "time": "2024-12-21T16:25:41+00:00"
+        },
+        {
+            "name": "utkarshgayguwal/laravel-factory-scaffold",
+            "version": "v2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/utkarshgayguwal/laravel-factory-scaffold.git",
+                "reference": "0613d612f18bf3426de75a84bff8c0af5c260734"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/utkarshgayguwal/laravel-factory-scaffold/zipball/0613d612f18bf3426de75a84bff8c0af5c260734",
+                "reference": "0613d612f18bf3426de75a84bff8c0af5c260734",
+                "shasum": ""
+            },
+            "require": {
+                "laravel/framework": "^9.0|^10.0|^11.0|^12.0",
+                "php": "^8.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "UtkarshGayguwal\\FactoryScaffold\\Providers\\FactoryScaffoldServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "UtkarshGayguwal\\FactoryScaffold\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Utkarsh Gayguwal",
+                    "email": "utkarshgayguwal123@gmail.com",
+                    "homepage": "https://github.com/utkarshgayguwal",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Automatically generate factories and seeders for Laravel models",
+            "keywords": [
+                "database",
+                "factory",
+                "laravel",
+                "scaffold",
+                "seeder"
+            ],
+            "support": {
+                "issues": "https://github.com/utkarshgayguwal/laravel-factory-scaffold/issues",
+                "source": "https://github.com/utkarshgayguwal/laravel-factory-scaffold/tree/v2.0.0"
+            },
+            "time": "2025-08-03T21:02:30+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
